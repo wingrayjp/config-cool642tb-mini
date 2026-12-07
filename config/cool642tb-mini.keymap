@@ -41,7 +41,7 @@
             key-positions = <11 12>;
         };
 
-        改行 {
+        kaigyo {
             bindings = <&kp LS(RET)>;
             timeout-ms = <200>;
             key-positions = <18 20>;
