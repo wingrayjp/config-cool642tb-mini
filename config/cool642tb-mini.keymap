@@ -21,30 +21,35 @@
             bindings = <&kp LANG2>;
             timeout-ms = <200>;
             key-positions = <12 13>;
+            layers = <0>;
         };
 
         jp-lang {
             bindings = <&kp LANG1>;
             timeout-ms = <200>;
             key-positions = <18 19>;
+            layers = <0>;
         };
 
         scroll {
             bindings = <&mo 5>;
             timeout-ms = <200>;
             key-positions = <19 20>;
+            layers = <0>;
         };
 
         scroll2 {
             bindings = <&mo 5>;
             timeout-ms = <200>;
             key-positions = <11 12>;
+            layers = <0>;
         };
 
         kaigyo {
             bindings = <&kp LS(RET)>;
             timeout-ms = <200>;
             key-positions = <18 20>;
+            layers = <0>;
         };
     };
 
