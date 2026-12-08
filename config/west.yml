@@ -4,6 +4,8 @@ manifest:
       url-base: https://github.com/zmkfirmware  
     - name: na-ka-no
       url-base: https://github.com/na-ka-no
+    - name: wingrayjp
+      url-base: https://github.com/wingrayjp
   
   projects:  
     - name: zmk
@@ -11,8 +13,8 @@ manifest:
       revision: for-cool642tb_mini  # カスタムブランチ名  
       import: app/west.yml  
     - name: zmk-pmw3610-driver  
-      remote: na-ka-no
-      revision: main  
-  
+      remote: wingrayjp
+      revision: inertia  
+      
   self:  
     path: config
